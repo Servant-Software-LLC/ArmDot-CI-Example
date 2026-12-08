@@ -6,3 +6,6 @@
 /MyTestLibrary/.vs
 /MyTestLibrary/bin
 /MyTestLibrary/obj
+/MyTestLibraryTests/bin
+
+MyTestLibraryTests/obj/
